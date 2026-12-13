@@ -1,6 +1,6 @@
 // Keeps the app working without signal: serves saved copies when offline,
 // and refreshes them whenever you're online.
-const CACHE = "your-coach-v1";
+const CACHE = "your-coach-v3";
 const CORE = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
