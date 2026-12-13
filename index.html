@@ -310,7 +310,7 @@ input[type=range]{accent-color:var(--pink);border:0;background:none}
 </style>
 <section data-v="guide">
 <h2 style="font-size:clamp(30px,4vw,42px)">Exercise guide</h2>
-<p class="mute" style="max-width:70ch;margin:6px 0 0">Every exercise in your week: the muscles it works, how to do it with good form, the variations you can use, and what the research says about how it helps your glute goal.</p>
+<p class="mute" style="max-width:70ch;margin:6px 0 0">Every exercise in the app, by day or by body area: the muscles it works, how to do it with good form, the variations you can use, and what the research says about how it helps your glute goal.</p>
 <div class="row" style="margin-top:12px"><label style="flex:1 1 260px">Search<input id="q" placeholder="e.g. thrust, cable, arms"></label></div>
 <div class="seg" id="gDay" style="margin-top:12px"></div>
 <div class="card" id="arms" style="margin-top:16px;display:none"></div>
@@ -701,13 +701,185 @@ steps:["Sit with a dumbbell or block beside your feet.","Lean back on your hands
 keys:["Legs stay together","Feet don't touch down","Chest stays lifted"],
 wrong:["Slumping","Rushing so your legs swing"],
 vars:[["Over a dumbbell",0,""],["Over a step",0,"Higher, so harder."]],
-goal:"Oblique strength and core control.",ev:ABS_EV,film:"Film from the front."}
+goal:"Oblique strength and core control.",ev:ABS_EV,film:"Film from the front."},
+{n:"Glute bridge",g:"Glutes",pm:"Gluteus maximus",sm:"Hamstrings, core",mg:["Glutes"],t:"w",cue:"Ribs down, drive through your heels and squeeze hard at the top.",
+steps:["Lie on your back, knees bent, feet flat and hip-width apart.","Rest the weight across your hips if you're using one.","Drive through your heels to lift your hips until your body is a straight line from knees to shoulders.","Squeeze your glutes for a second, then lower slowly."],
+keys:["Ribs down, no lower-back arch","Full squeeze at the top","Controlled lowering"],wrong:["Pushing through your toes","Arching your back instead of squeezing your glutes"],
+vars:[["Bodyweight",0,""],["Barbell",2.5,"Use a pad."],["Dumbbell",2,""],["Banded",0,"Band above your knees, push them out."],["Single-leg",0,"One foot down, the other leg up."]],goal:"A simple glute builder you can do anywhere, and a great warm-up or finisher.",ev:[],film:"Film from the side."},
+{n:"Sumo squat",g:"Glutes",pm:"Gluteus maximus, adductors, quadriceps",sm:"Core",mg:["Glutes","Adductors"],t:"w",cue:"Wide stance, toes out, sit straight down and push your knees out.",
+steps:["Stand with your feet wide and toes turned out.","Hold a dumbbell or kettlebell between your legs.","Sit straight down, pushing your knees out over your toes.","Drive up through your heels and squeeze your glutes at the top."],
+keys:["Knees track over toes","Chest up","Full depth you can control"],wrong:["Knees caving in","Leaning forward"],
+vars:[["Dumbbell",2,""],["Kettlebell",2,""],["Barbell",2.5,""],["Smith machine",2.5,""]],goal:"Works your glutes and inner thighs together.",ev:[],film:"Film from the front."},
+{n:"Goblet squat",g:"Legs",pm:"Quadriceps, gluteus maximus",sm:"Adductors, core",mg:["Quads","Glutes"],t:"w",cue:"Hold the weight at your chest and sit tall between your knees.",
+steps:["Hold a dumbbell or kettlebell close to your chest.","Feet about shoulder-width, toes slightly out.","Sit down between your knees, keeping your chest tall.","Push the floor away to stand."],
+keys:["Chest stays tall","Heels down","Knees follow toes"],wrong:["Rounding forward","Heels lifting"],
+vars:[["Dumbbell",2,""],["Kettlebell",2,""],["Heels raised",2,"Heels on a small plate for more depth."]],goal:"A friendly squat that's easy to learn and builds legs and glutes.",ev:[],film:"Film from the side."},
+{n:"Frog pump",g:"Glutes",pm:"Gluteus maximus",sm:"Adductors",mg:["Glutes"],t:"b",cue:"Soles together, knees out, squeeze your glutes to lift.",
+steps:["Lie on your back with the soles of your feet together and knees falling out.","Pull your heels in towards your bum.","Squeeze your glutes to lift your hips.","Pause at the top, then lower."],
+keys:["Soles stay together","Hips lift from a glute squeeze","Quick, controlled reps"],wrong:["Pushing with your lower back"],
+vars:[["Bodyweight",0,""],["Holding a dumbbell",0,"Weight on your hips."],["Banded",0,""]],goal:"A high-rep glute burner, perfect as a finisher.",ev:[],film:"Film from the side."},
+{n:"Curtsy lunge",g:"Glutes",pm:"Gluteus maximus, gluteus medius",sm:"Quadriceps, adductors",mg:["Glutes","Quads"],t:"w",cue:"Step back and across, keep your hips square and push through your front heel.",
+steps:["Stand tall holding the weights.","Step one leg back and across behind the other, like a curtsy.","Lower until your front thigh is about parallel.","Push through your front heel to return. Do one side, then switch."],
+keys:["Hips stay facing forward","Front knee tracks over toes","Controlled lowering"],wrong:["Twisting your hips","Front knee caving in"],
+vars:[["Dumbbells",2,""],["Bodyweight",0,""],["Smith machine",2.5,""]],goal:"Hits the side of your glutes for a rounder shape.",ev:[],film:"Film from the front."},
+{n:"Sumo deadlift",g:"Glutes",pm:"Gluteus maximus, adductors, hamstrings",sm:"Back, quadriceps, grip",mg:["Glutes","Hamstrings","Adductors"],t:"w",cue:"Wide stance, chest up, push the floor apart as you stand.",
+steps:["Stand wide with toes turned out, bar over your mid-foot.","Grip the bar inside your knees, arms straight.","Brace, chest up, then push the floor apart to stand.","Lock out with your glutes and lower with control."],
+keys:["Flat back","Knees push out","Bar stays close"],wrong:["Hips shooting up first","Rounding your back"],
+vars:[["Barbell",2.5,""],["Dumbbell",2,""],["Kettlebell",2,""]],goal:"A big glute and inner-thigh lift that lets you go heavy.",ev:[],film:"Film from the side."},
+{n:"Banded side walk",g:"Glutes",pm:"Gluteus medius, gluteus minimus",sm:"Upper gluteus maximus",mg:["Glutes"],t:"b",cue:"Stay low, push your knees out and never let the band go slack.",
+steps:["Put a mini band above your knees or around your ankles.","Sit back into a quarter squat.","Step sideways, keeping tension on the band.","Take the same number of steps back the other way."],
+keys:["Stays low","Toes point forward","Band tight the whole time"],wrong:["Standing up tall","Feet coming together"],
+vars:[["Band above knees",0,""],["Band at ankles",0,"Harder."]],goal:"Wakes up and shapes the side of your glutes.",ev:[],film:"Film from the front."},
+{n:"Fire hydrant",g:"Glutes",pm:"Gluteus medius",sm:"Gluteus maximus, core",mg:["Glutes"],t:"b",cue:"Keep your back flat and lift your knee out to the side.",
+steps:["Get on all fours, hands under shoulders, knees under hips.","Keeping your knee bent, lift one leg out to the side.","Pause at the top, then lower slowly.","Do all reps on one side, then switch."],
+keys:["Back stays flat","Hips stay level","Slow lowering"],wrong:["Leaning your body away","Rushing"],
+vars:[["Bodyweight",0,""],["Banded",0,"Band above your knees."],["Ankle weight",0,""]],goal:"Targets the side glutes with no equipment.",ev:[],film:"Film from behind."},
+{n:"Donkey kick",g:"Glutes",pm:"Gluteus maximus",sm:"Hamstrings",mg:["Glutes"],t:"b",cue:"Knee bent, push your heel up to the ceiling and squeeze.",
+steps:["Get on all fours, back flat.","Keeping your knee bent at 90 degrees, push one heel up towards the ceiling.","Squeeze your glute at the top.","Lower with control. Finish one side, then switch."],
+keys:["Back stays flat","Movement from the hip","Squeeze at the top"],wrong:["Arching your lower back","Swinging"],
+vars:[["Bodyweight",0,""],["Banded",0,""],["Cable",1.25,"Ankle strap, kneeling."],["Smith machine",2.5,""]],goal:"A direct glute isolation move.",ev:[],film:"Film from the side."},
+{n:"Smith machine squat",g:"Legs",pm:"Quadriceps, gluteus maximus",sm:"Adductors, core",mg:["Quads","Glutes"],t:"w",cue:"Feet slightly forward, sit down and back, drive up through your heels.",
+steps:["Set the bar at shoulder height and step under it, bar on your upper back.","Place your feet slightly in front of the bar, shoulder-width.","Unrack, then sit down and back as low as you can control.","Drive up through your heels."],
+keys:["Feet slightly forward","Knees track over toes","Full depth"],wrong:["Heels lifting","Half reps"],
+vars:[["Standard",2.5,""],["Feet forward, glute focus",2.5,""],["Narrow stance",2.5,"More quads."]],goal:"A stable squat that lets you focus on your legs and glutes.",ev:[],film:"Film from the side."},
+{n:"Hack squat",g:"Legs",pm:"Quadriceps, gluteus maximus",sm:"Adductors",mg:["Quads","Glutes"],t:"w",cue:"Back flat on the pad, lower deep and push through your whole foot.",
+steps:["Stand on the platform with your back against the pad and shoulders under the pads.","Feet shoulder-width, a little forward.","Release the safeties and lower as deep as you can control.","Push back up without locking your knees hard."],
+keys:["Back stays on the pad","Deep, controlled range","Knees track over toes"],wrong:["Bouncing at the bottom","Locking out hard"],
+vars:[["Machine",5,""],["Feet high",5,"More glutes."],["Feet low",5,"More quads."]],goal:"Heavy, stable leg work.",ev:[],film:"Film from the side."},
+{n:"Back squat",g:"Legs",pm:"Quadriceps, gluteus maximus",sm:"Adductors, hamstrings, core",mg:["Quads","Glutes"],t:"w",cue:"Big breath, brace, sit down between your hips and drive up.",
+steps:["Bar on your upper back, hands just outside your shoulders.","Feet about shoulder-width, toes slightly out.","Brace, then sit down between your hips as deep as you can with a flat back.","Drive up through your whole foot."],
+keys:["Brace before every rep","Knees follow toes","Chest and hips rise together"],wrong:["Heels lifting","Knees caving in","Chest dropping"],
+vars:[["Barbell",2.5,""],["Smith machine",2.5,""],["Safety bar",2.5,""]],goal:"A classic lower-body builder for glutes and thighs.",ev:[["Over 9 weeks, back squats grew the glutes by a similar amount to hip thrusts, and grew the thighs more.","S1"]],film:"Film from the side."},
+{n:"Split squat",g:"Glutes",pm:"Quadriceps, gluteus maximus",sm:"Adductors",mg:["Quads","Glutes"],t:"w",cue:"Long stance, drop your back knee straight down.",
+steps:["Take a long stride, one foot forward and one back, back heel lifted.","Keep your chest tall with a slight forward lean.","Lower until your back knee nearly touches the floor.","Push through your front heel. Do one side, then switch."],
+keys:["Front heel down","Straight up and down","Hips level"],wrong:["Short stride","Front knee caving in"],
+vars:[["Dumbbells",2,""],["Smith machine",2.5,""],["Bodyweight",0,""]],goal:"A simpler version of the Bulgarian split squat.",ev:[],film:"Film from the side."},
+{n:"Nordic curl",g:"Legs",pm:"Hamstrings",sm:"Calves, glutes",mg:["Hamstrings"],t:"b",cue:"Lower as slowly as you can with a straight line from knees to head.",
+steps:["Kneel with your ankles anchored under a pad or held by a partner.","Keep a straight line from knees to head.","Lower forward as slowly as you can.","Catch yourself with your hands and push back up."],
+keys:["Hips stay straight","Slow lowering","Control all the way"],wrong:["Bending at the hips"],
+vars:[["Bodyweight",0,""],["Band-assisted",0,"Band from behind for help."],["Partial range",0,"Lower only partway."]],goal:"A tough hamstring move for strength.",ev:[],film:"Film from the side."},
+{n:"Good morning",g:"Legs",pm:"Hamstrings, gluteus maximus",sm:"Spinal erectors",mg:["Hamstrings","Glutes"],t:"w",cue:"Soft knees, push your hips back with a flat back.",
+steps:["Bar on your upper back or hands behind your head.","Soften your knees slightly.","Push your hips back, lowering your chest with a flat back until you feel the stretch.","Drive your hips forward to stand."],
+keys:["Flat back","Hips move back","Knee bend stays the same"],wrong:["Rounding your back","Going too heavy"],
+vars:[["Barbell",2.5,""],["Bodyweight",0,""],["Banded",0,""]],goal:"Teaches the hip hinge and stretches the hamstrings.",ev:[],film:"Film from the side."},
+{n:"Leg extension",g:"Legs",pm:"Quadriceps",sm:"",mg:["Quads"],t:"w",cue:"Squeeze at the top and lower slowly.",
+steps:["Sit with the pad just above your ankles and back against the seat.","Hold the handles.","Straighten your legs and squeeze at the top.","Lower slowly."],
+keys:["Back stays on the seat","Pause at the top","Slow lowering"],wrong:["Swinging the weight up"],
+vars:[["Machine",2.5,""],["Single-leg",1.25,""]],goal:"Isolates the front of the thighs. Do it after your glute lifts.",ev:[],film:"Film from the side."},
+{n:"Wall sit",g:"Legs",pm:"Quadriceps",sm:"Glutes",mg:["Quads"],t:"b",cue:"Back flat on the wall, knees at 90 degrees, hold.",
+steps:["Stand with your back against a wall.","Walk your feet out and slide down until your knees are at 90 degrees.","Hold, breathing steadily.","Count the seconds as your reps."],
+keys:["Back flat on the wall","Knees over ankles","Steady breathing"],wrong:["Hands pushing on your thighs"],
+vars:[["Bodyweight",0,""],["Holding a plate",0,""]],goal:"Leg endurance with no equipment.",ev:[],film:"Film from the side."},
+{n:"Calf raise",g:"Legs",pm:"Calves (gastrocnemius, soleus)",sm:"",mg:[],t:"w",cue:"Full stretch at the bottom, pause at the top.",
+steps:["Stand with the balls of your feet on a step.","Lower your heels into a full stretch.","Rise up as high as you can and pause.","Lower slowly."],
+keys:["Full range","Pause at the top","No bouncing"],wrong:["Bouncing through short reps"],
+vars:[["Machine",2.5,""],["Dumbbell",2,"One leg at a time."],["Smith machine",2.5,""],["Seated",2.5,""]],goal:"Shapes the lower legs.",ev:[],film:"Film from the side."},
+{n:"Straight-arm pulldown",g:"Back",pm:"Latissimus dorsi",sm:"Triceps (long head), core",mg:["Back"],t:"w",cue:"Arms straight, sweep the bar down to your thighs.",
+steps:["Stand facing a high cable with a bar or rope.","Hinge forward slightly, arms straight.","Sweep the bar down in an arc to your thighs.","Return slowly to a stretch overhead."],
+keys:["Arms stay straight","Torso stays still","Squeeze at the bottom"],wrong:["Bending your elbows into a pushdown"],
+vars:[["Bar",2.5,""],["Rope",1.25,""],["Single-arm",1.25,""]],goal:"Isolates the lats for a defined back.",ev:[],film:"Film from the side."},
+{n:"Bent-over row",g:"Back",pm:"Latissimus dorsi, middle back",sm:"Rear deltoids, biceps",mg:["Back"],t:"w",cue:"Hinge to 45 degrees, flat back, pull to your lower ribs.",
+steps:["Hold the bar with an overhand grip.","Hinge forward to about 45 degrees, back flat.","Pull the bar to your lower ribs.","Lower under control."],
+keys:["Flat back","Torso stays still","Elbows drive back"],wrong:["Standing up as you pull","Jerking the weight"],
+vars:[["Barbell",2.5,""],["Dumbbells",2,""],["Smith machine",2.5,""],["Underhand grip",2.5,""]],goal:"Builds a strong, toned back.",ev:[],film:"Film from the side."},
+{n:"T-bar row",g:"Back",pm:"Middle back, latissimus dorsi",sm:"Rear deltoids, biceps",mg:["Back"],t:"w",cue:"Chest up, pull the handles to your stomach and squeeze.",
+steps:["Stand over the bar or lie chest-down on the machine pad.","Grab the handles with a flat back.","Pull towards your stomach, squeezing your shoulder blades.","Lower slowly."],
+keys:["Flat back","Shoulder blades squeeze","Full stretch"],wrong:["Rounding your back","Using momentum"],
+vars:[["Machine (chest supported)",2.5,""],["Landmine",2.5,""]],goal:"Thickens the middle of your back.",ev:[],film:"Film from the side."},
+{n:"Reverse fly",g:"Back",pm:"Rear deltoids",sm:"Middle trapezius, rhomboids",mg:["Shoulders","Back"],t:"w",cue:"Soft elbows, open your arms wide and squeeze your shoulder blades.",
+steps:["Sit facing the pec deck, or hinge forward holding light dumbbells.","Arms out in front, soft elbows.","Open your arms wide in an arc.","Squeeze, then return slowly."],
+keys:["Light weight","Elbows stay soft","No shrugging"],wrong:["Swinging","Going too heavy"],
+vars:[["Machine",2.5,""],["Dumbbell",1,""],["Cable",1.25,""]],goal:"Shapes the back of your shoulders for good posture.",ev:[],film:"Film from behind."},
+{n:"Front raise",g:"Arms & shoulders",pm:"Front deltoids",sm:"Upper chest",mg:["Shoulders"],t:"w",cue:"Raise to shoulder height in front, lower slowly.",
+steps:["Stand tall, weights in front of your thighs.","Raise them in front of you to shoulder height.","Pause, then lower slowly."],
+keys:["Stops at shoulder height","No swinging","Slow lowering"],wrong:["Leaning back","Going too heavy"],
+vars:[["Dumbbell",1,""],["Plate",1.25,""],["Cable",1.25,""]],goal:"Shapes the front of your shoulders.",ev:[],film:"Film from the side."},
+{n:"Cable Y-raise",g:"Arms & shoulders",pm:"Side and rear deltoids, lower trapezius",sm:"",mg:["Shoulders"],t:"w",cue:"Raise your arms up and out into a Y.",
+steps:["Stand between two low cables with the handles crossed.","Raise your arms up and out into a Y shape.","Pause, then lower slowly."],
+keys:["Light weight","Arms form a Y","Controlled"],wrong:["Shrugging"],
+vars:[["Cable",1.25,""],["Dumbbell, lying on an incline",1,""]],goal:"Rounds the shoulders and helps posture.",ev:[],film:"Film from the front."},
+{n:"Preacher curl",g:"Arms & shoulders",pm:"Biceps",sm:"Brachialis",mg:["Biceps"],t:"w",cue:"Arms on the pad, curl up, lower all the way slowly.",
+steps:["Sit at the preacher bench with your upper arms flat on the pad.","Hold the bar or dumbbell with an underhand grip.","Curl up and squeeze.","Lower slowly to almost straight arms."],
+keys:["Upper arms stay on the pad","Full range","Slow lowering"],wrong:["Lifting your elbows","Dropping the weight"],
+vars:[["EZ bar",2.5,""],["Dumbbell",1,""],["Machine",2.5,""]],goal:"Isolates the biceps for defined arms.",ev:[],film:"Film from the side."},
+{n:"Concentration curl",g:"Arms & shoulders",pm:"Biceps",sm:"",mg:["Biceps"],t:"w",cue:"Elbow on your inner thigh, curl slowly and squeeze.",
+steps:["Sit with your elbow resting on your inner thigh.","Let the dumbbell hang down.","Curl up slowly and squeeze.","Lower all the way."],
+keys:["Elbow stays put","Slow tempo","Full range"],wrong:["Swinging"],
+vars:[["Dumbbell",1,""],["Cable",1.25,""]],goal:"A focused biceps finisher.",ev:[],film:"Film from the side."},
+{n:"Skull crusher",g:"Arms & shoulders",pm:"Triceps",sm:"",mg:["Triceps"],t:"w",cue:"Elbows pointing up, lower to your forehead, straighten fully.",
+steps:["Lie on a bench holding the weight above your chest.","Keep your upper arms still and elbows pointing up.","Bend your elbows to lower the weight towards your forehead.","Straighten your arms fully."],
+keys:["Upper arms stay still","Elbows in","Controlled lowering"],wrong:["Elbows flaring out","Moving your shoulders"],
+vars:[["EZ bar",2.5,""],["Dumbbells",1,""],["Cable",1.25,""]],goal:"Firms the back of the arms.",ev:[],film:"Film from the side."},
+{n:"Tricep kickback",g:"Arms & shoulders",pm:"Triceps",sm:"",mg:["Triceps"],t:"w",cue:"Upper arm still, straighten your arm back and squeeze.",
+steps:["Hinge forward with one hand on a bench.","Upper arm tucked in, parallel to the floor.","Straighten your arm back fully and squeeze.","Return slowly."],
+keys:["Upper arm stays still","Full straightening","Slow return"],wrong:["Swinging the weight"],
+vars:[["Dumbbell",1,""],["Cable",1.25,""]],goal:"Targets the back of the arm.",ev:[],film:"Film from the side."},
+{n:"Bench dip",g:"Arms & shoulders",pm:"Triceps",sm:"Front deltoids, chest",mg:["Triceps"],t:"b",cue:"Hips close to the bench, lower until your elbows are at 90 degrees.",
+steps:["Sit on the edge of a bench, hands beside your hips.","Slide forward so your hips are just off the bench.","Bend your elbows to lower until they're at about 90 degrees.","Press back up."],
+keys:["Hips close to the bench","Elbows point back","Controlled"],wrong:["Going too deep","Shoulders rolling forward"],
+vars:[["Knees bent",0,"Easier."],["Legs straight",0,"Harder."]],goal:"Tones the back of the arms with no equipment.",ev:[],film:"Film from the side."},
+{n:"Push-up",g:"Chest",pm:"Chest, triceps",sm:"Front deltoids, core",mg:["Chest","Triceps"],t:"b",cue:"Body in one straight line, chest to the floor.",
+steps:["Hands just wider than your shoulders.","Body in a straight line from head to heels, or knees.","Lower your chest to the floor.","Push away."],
+keys:["Straight line","Elbows at about 45 degrees","Full range"],wrong:["Hips sagging","Half reps"],
+vars:[["On knees",0,"Easier."],["Full",0,""],["Hands on a bench",0,"Easier."]],goal:"Upper-body strength anywhere.",ev:[],film:"Film from the side."},
+{n:"Dumbbell bench press",g:"Chest",pm:"Chest",sm:"Triceps, front deltoids",mg:["Chest","Triceps"],t:"w",cue:"Shoulder blades back, lower to chest level, press up together.",
+steps:["Lie on a flat bench with dumbbells at chest level.","Squeeze your shoulder blades back, feet planted.","Press the dumbbells up and slightly in.","Lower slowly to chest level."],
+keys:["Shoulder blades back","Controlled lowering","Feet planted"],wrong:["Bouncing","Elbows flared wide"],
+vars:[["Flat bench",2,""],["Smith machine",2.5,""],["Machine",2.5,""]],goal:"Balanced upper-body strength.",ev:[],film:"Film from the side."},
+{n:"Incline dumbbell press",g:"Chest",pm:"Upper chest",sm:"Front deltoids, triceps",mg:["Chest","Shoulders"],t:"w",cue:"Bench at 30 degrees, press up and slightly in.",
+steps:["Set the bench to about 30 degrees.","Start with the dumbbells at upper-chest level.","Press up and slightly in.","Lower slowly."],
+keys:["Low incline","Shoulder blades back","Controlled"],wrong:["Bench too steep"],
+vars:[["Dumbbell",2,""],["Smith machine",2.5,""]],goal:"Lifts and shapes the upper chest.",ev:[],film:"Film from the side."},
+{n:"Chest fly",g:"Chest",pm:"Chest",sm:"Front deltoids",mg:["Chest"],t:"w",cue:"Soft elbows, open wide, then hug the weights back together.",
+steps:["Lie on a bench or sit at the machine, arms out in front.","Soft bend in your elbows.","Open your arms wide until you feel a chest stretch.","Bring them back together in an arc."],
+keys:["Elbows stay soft","Controlled stretch","Squeeze together"],wrong:["Turning it into a press"],
+vars:[["Machine",2.5,""],["Cable",1.25,""],["Dumbbell",1,""]],goal:"Isolates the chest.",ev:[],film:"Film from the front."},
+{n:"Plank",g:"Abs",pm:"Core (rectus abdominis, transverse abdominis)",sm:"Glutes, shoulders",mg:["Core"],t:"b",cue:"Squeeze your glutes and keep a straight line from head to heels.",
+steps:["Forearms on the floor, elbows under your shoulders.","Step your feet back.","Squeeze your glutes and brace your stomach.","Hold, breathing steadily. Count seconds as reps."],
+keys:["Straight line","Glutes squeezed","Steady breathing"],wrong:["Hips sagging","Bum too high"],
+vars:[["Forearms",0,""],["On knees",0,"Easier."],["High plank",0,"Hands under shoulders."]],goal:"Core strength for every lift.",ev:[],film:"Film from the side."},
+{n:"Side plank",g:"Abs",pm:"Obliques",sm:"Gluteus medius, shoulders",mg:["Core"],t:"b",cue:"Hips high, straight line from head to feet.",
+steps:["Lie on your side with your elbow under your shoulder.","Stack your feet or stagger them.","Lift your hips into a straight line.","Hold, then switch sides. Count seconds as reps."],
+keys:["Hips stay high","Straight line","Shoulder over elbow"],wrong:["Hips dropping"],
+vars:[["Knees bent",0,"Easier."],["Full",0,""],["With hip dips",0,""]],goal:"Strengthens your waist and side glutes.",ev:[],film:"Film from the front."},
+{n:"Dead bug",g:"Abs",pm:"Core (transverse abdominis, rectus abdominis)",sm:"",mg:["Core"],t:"b",cue:"Lower back pressed down, extend the opposite arm and leg slowly.",
+steps:["Lie on your back, arms up and knees bent at 90 degrees above your hips.","Press your lower back into the floor.","Slowly lower one arm overhead and straighten the opposite leg.","Return and switch sides."],
+keys:["Lower back stays down","Slow and controlled","Breathe out as you extend"],wrong:["Back arching off the floor"],
+vars:[["Bodyweight",0,""],["Holding a light weight",0,""]],goal:"Deep core control that protects your back.",ev:[],film:"Film from the side."},
+{n:"Bicycle crunch",g:"Abs",pm:"Obliques, rectus abdominis",sm:"Hip flexors",mg:["Core"],t:"b",cue:"Elbow to opposite knee, slow and controlled.",
+steps:["Lie on your back, hands lightly behind your head.","Lift your shoulders and bring one knee in.","Rotate so your opposite elbow moves towards that knee.","Switch sides in a pedalling motion."],
+keys:["Rotate from your ribs","Slow tempo","Don't pull on your neck"],wrong:["Yanking your head","Rushing"],
+vars:[["Bodyweight",0,""]],goal:"Works your waist and abs together.",ev:[],film:"Film from the side."},
+{n:"Cable crunch",g:"Abs",pm:"Rectus abdominis",sm:"Obliques",mg:["Core"],t:"w",cue:"Round your spine down towards your knees.",
+steps:["Kneel facing a high cable with a rope behind your head.","Keep your hips still.","Crunch down by rounding your spine.","Return slowly."],
+keys:["Hips stay still","Spine rounds","Controlled"],wrong:["Just bending at the hips"],
+vars:[["Rope",2.5,""]],goal:"Loaded ab work for a stronger core.",ev:[],film:"Film from the side."},
+{n:"Hanging knee raise",g:"Abs",pm:"Rectus abdominis (lower), hip flexors",sm:"Grip",mg:["Core"],t:"b",cue:"Curl your pelvis up, no swinging.",
+steps:["Hang from a bar or use a captain's chair.","Bring your knees up towards your chest.","Curl your pelvis up at the top.","Lower slowly."],
+keys:["No swinging","Pelvis curls","Slow lowering"],wrong:["Swinging"],
+vars:[["Hanging",0,""],["Captain's chair",0,""]],goal:"Strengthens the lower abs.",ev:[],film:"Film from the side."},
+{n:"Mountain climber",g:"Abs",pm:"Core",sm:"Hip flexors, shoulders",mg:["Core"],t:"b",cue:"Hips level, drive your knees in fast.",
+steps:["Start in a high plank, hands under shoulders.","Drive one knee towards your chest.","Switch legs quickly.","Keep your hips level."],
+keys:["Hips level","Shoulders over hands","Steady rhythm"],wrong:["Bum too high"],
+vars:[["Fast",0,""],["Slow",0,"More control."]],goal:"Core work that gets your heart rate up.",ev:[],film:"Film from the side."},
+{n:"Pallof press",g:"Abs",pm:"Obliques, core",sm:"Glutes",mg:["Core"],t:"w",cue:"Press straight out and don't let the cable twist you.",
+steps:["Stand side-on to a cable at chest height, holding the handle at your chest.","Step away so there's tension.","Press the handle straight out and hold for 2 seconds.","Bring it back in. Switch sides."],
+keys:["Body stays square","Arms press straight","Brace"],wrong:["Twisting towards the cable"],
+vars:[["Cable",1.25,""],["Band",0,""]],goal:"Builds a strong, stable waist.",ev:[],film:"Film from the front."},
+{n:"Ab wheel rollout",g:"Abs",pm:"Rectus abdominis, core",sm:"Lats, shoulders",mg:["Core"],t:"b",cue:"Ribs down, roll out only as far as you can keep your back flat.",
+steps:["Kneel holding the wheel under your shoulders.","Brace and tuck your ribs down.","Roll forward as far as you can control.","Pull back in with your abs."],
+keys:["Back stays flat","Controlled range","Ribs down"],wrong:["Lower back sagging"],
+vars:[["From knees",0,""],["Partial range",0,"Easier."]],goal:"Advanced core strength.",ev:[],film:"Film from the side."},
+{n:"Bird dog",g:"Abs",pm:"Core, lower back",sm:"Glutes, shoulders",mg:["Core"],t:"b",cue:"Reach long with your opposite arm and leg, hips level.",
+steps:["Get on all fours.","Extend one arm forward and the opposite leg back.","Hold for 2 seconds with your hips level.","Return and switch sides."],
+keys:["Hips level","Back flat","Slow"],wrong:["Twisting your hips"],
+vars:[["Bodyweight",0,""]],goal:"Core stability and a happier lower back.",ev:[],film:"Film from the side."}
 ];
 const BY=Object.fromEntries(L.map(e=>[e.n,e]));
 let CUST={};const ALL=()=>L.concat(Object.values(CUST).filter(c=>!BY[c.n]));
 const info=n=>BY[n]||CUST[n]||{n,g:"Other",pm:"",sm:"",mg:[],t:"w",cue:"",steps:[],keys:[],wrong:[],vars:[["Standard",2.5,""]],goal:"",ev:[],film:""};
 const varOf=(e,v)=>{const a=e.vars.find(x=>x[0]===v)||e.vars[0];return{n:a[0],inc:a[1],tip:a[2],assist:!!a[3]}};
-const GROUPS=["Glutes","Hamstrings","Quads","Adductors","Back","Shoulders","Biceps","Triceps","Core"];
+const GROUPS=["Glutes","Hamstrings","Quads","Adductors","Back","Chest","Shoulders","Biceps","Triceps","Core"];
 const NONC=L.filter(e=>e.t!=="c").map(e=>e.n);
 
 /* ================= default week ================= */
@@ -1061,7 +1233,12 @@ if(rs){if(rs.dataset.sure!=="1"){rs.dataset.sure="1";rs.textContent="Sure? Tap a
 
 
 /* ================= your own exercises ================= */
-const AREAS=["Glutes","Hamstrings","Quads","Adductors","Back","Shoulders","Biceps","Triceps","Core","Cardio"];
+let textAI=null;
+async function aiWrite(name,area){const pr=`You are an expert, warm personal trainer writing a short spoken walkthrough for a gym app used by a woman training to build her glutes. Exercise name: "${name}". Body area she picked: ${area}.
+Reply with JSON only, no other text, in this shape: {"known": true or false (false if you are not sure what this exercise is), "area": one of ${JSON.stringify(AREAS)}, "type": "w" if it is usually loaded with weights or "b" if bodyweight, "steps": an array of 4 or 5 short steps in UK English, each one sentence the coach reads aloud, covering setup, the movement and the finish, "cue": one short coaching cue, "avoid": an array of 2 or 3 common mistakes, each a short phrase, "variations": an array of up to 4 common equipment variations such as "Cable", "Dumbbell" or "Smith machine"}.
+Keep it safe and conventional. If you are not sure what the exercise is, set known to false and keep the steps general.`;
+return await textAI.json(pr)}
+const AREAS=["Glutes","Hamstrings","Quads","Adductors","Back","Chest","Shoulders","Biceps","Triceps","Core","Cardio"];
 function normCustom(c){const area=c.area||"Glutes",t=c.t||"w",inc=t==="w"?(+c.inc||2.5):0,steps=(c.steps||[]).filter(Boolean),vars=(c.vars&&c.vars.length?c.vars:["Standard"]);
 return{n:c.n,g:area==="Cardio"?"Cardio":area,pm:area==="Cardio"?"Heart and lungs":area,sm:"",mg:area==="Cardio"?[]:[area],t:area==="Cardio"?"c":t,cue:c.cue||"",steps,keys:steps,wrong:(c.wrong||[]).filter(Boolean),vars:vars.map(v=>[v,inc,""]),goal:c.why||"Your own exercise.",ev:[],film:"",custom:true,id:c.id}}
 function syncCustom(){CUST={};(data.custom||[]).forEach(c=>{if(c&&c.n)CUST[c.n]=normCustom(c)})}
@@ -1075,16 +1252,25 @@ const c=cxEdit;$("#cxForm").innerHTML=`<div class="card" style="margin:10px 0;ba
 <label>Type<select id="cxT"><option value="w"${c.t!=="b"?" selected":""}>Weights (track kg)</option><option value="b"${c.t==="b"?" selected":""}>Bodyweight (track reps)</option></select></label>
 <label id="cxIL">Weight step kg<input id="cxI" type="number" min="0.5" step="any" value="${esc(c.inc??2.5)}"></label></div>
 <label style="margin-top:10px">Variations (optional, separated by commas)<input id="cxV" value="${esc((c.vars||[]).join(", "))}" placeholder="e.g. Cable, Dumbbell, Smith machine"></label>
-<label style="margin-top:10px">How to do it (optional, one step per line). Your coach reads these aloud.<textarea id="cxS" rows="4" placeholder="Set the bench at knee height&#10;Feet flat, shins vertical&#10;Drive through your heels and squeeze">${esc((c.steps||[]).join("\n"))}</textarea></label>
+${textAI?`<div class="ctl" style="margin-top:10px"><button class="go" id="cxAI">✨ Write the walkthrough for me</button></div><p class="small mute" style="margin:6px 0 0">Type the name, tap the button, then check what Claude wrote. Leave the steps blank and they'll be written for you when you save.</p>`:""}<label style="margin-top:10px">How to do it (optional, one step per line). Your coach reads these aloud.<textarea id="cxS" rows="4" placeholder="Set the bench at knee height&#10;Feet flat, shins vertical&#10;Drive through your heels and squeeze">${esc((c.steps||[]).join("\n"))}</textarea></label>
 <label style="margin-top:10px">Quick cue (optional, one line)<input id="cxC" value="${esc(c.cue||"")}" placeholder="e.g. Chin tucked, squeeze at the top"></label>
 <label style="margin-top:10px">Things to avoid (optional, one per line)<textarea id="cxW" rows="2">${esc((c.wrong||[]).join("\n"))}</textarea></label>
 <div class="ctl"><button class="go" id="cxSave">Save exercise</button><button id="cxCancel">Cancel</button></div><p class="small" id="cxMsg"></p></div>`;
 const tog=()=>{const cardio=$("#cxA").value==="Cardio";$("#cxT").disabled=cardio;$("#cxIL").style.display=cardio||$("#cxT").value==="b"?"none":""};$("#cxA").onchange=tog;$("#cxT").onchange=tog;tog();
+const fillAI=async(quiet)=>{const n=$("#cxN").value.trim();if(!n){$("#cxMsg").textContent="Type the exercise name first.";return false}
+$("#cxMsg").textContent="Writing your walkthrough…";const b=$("#cxAI");if(b)b.disabled=true;
+try{const r=await aiWrite(n,$("#cxA").value);if(!r||!Array.isArray(r.steps)||!r.steps.length)throw 0;
+$("#cxS").value=r.steps.map(String).join("\n");if(r.cue&&!$("#cxC").value.trim())$("#cxC").value=String(r.cue);if(Array.isArray(r.avoid)&&!$("#cxW").value.trim())$("#cxW").value=r.avoid.map(String).join("\n");
+if(Array.isArray(r.variations)&&r.variations.length&&!$("#cxV").value.trim())$("#cxV").value=r.variations.map(String).join(", ");
+if(!quiet){if(AREAS.includes(r.area))$("#cxA").value=r.area;if(r.type==="w"||r.type==="b")$("#cxT").value=r.type;$("#cxA").onchange()}
+$("#cxMsg").textContent=r.known===false?"I'm not sure exactly what this exercise is, so I kept it general. Please check it before saving.":quiet?"":"Done. Check it over and change anything, then save.";if(b)b.disabled=false;return true}
+catch(err){if(b)b.disabled=false;$("#cxMsg").textContent=err&&err.code==="rate_limited"?"I'm a bit busy, try again in a minute.":"I couldn't write it just now. You can save without steps or try again.";return false}};
+const ai=$("#cxAI");if(ai)ai.onclick=()=>fillAI(false);
 $("#cxCancel").onclick=()=>{cxEdit=null;renderCustom()};
 $("#cxSave").onclick=async()=>{const n=$("#cxN").value.trim().replace(/\s+/g," ");if(!n){$("#cxMsg").textContent="Give it a name.";return}
 if(BY[n]){$("#cxMsg").textContent="That one's already in the built-in list, so pick it from the dropdown.";return}
 if((data.custom||[]).some(x=>x.n.toLowerCase()===n.toLowerCase()&&x.id!==c.id)){$("#cxMsg").textContent="You already have an exercise with that name.";return}
-const lines=v=>v.split("\n").map(x=>x.trim()).filter(Boolean);const area=$("#cxA").value;
+const lines=v=>v.split("\n").map(x=>x.trim()).filter(Boolean);if(textAI&&!lines($("#cxS").value).length){$("#cxSave").disabled=true;await fillAI(true);$("#cxSave").disabled=false}const area=$("#cxA").value;
 const o={n,area,t:area==="Cardio"?"c":$("#cxT").value,inc:+$("#cxI").value||2.5,vars:$("#cxV").value.split(",").map(x=>x.trim()).filter(Boolean),steps:lines($("#cxS").value),cue:$("#cxC").value.trim(),wrong:lines($("#cxW").value),ts:Date.now()};
 const id=c.id||newId("x");$("#cxSave").disabled=true;
 try{if(c.id&&c.n&&c.n!==n){for(const k of DAYKEYS){const p=dayPlan(k);if(p.custom&&p.items.some(i=>i.ex===c.n))await put("days",k,{name:p.name,rest:!!p.rest,items:p.items.map(i=>i.ex===c.n?{...i,ex:n}:i)})}}
@@ -1183,11 +1369,11 @@ $("#fHist").addEventListener("click",e=>{const b=e.target.closest("[data-dr]");i
 
 /* ================= guide ================= */
 let gFilter="all";
-const GF=[["all","All"],...DAYKEYS.filter(k=>k!=="thu").map(k=>[k,DAYN[k]])];
+const GF=[["all","All"],...DAYKEYS.filter(k=>k!=="thu").map(k=>[k,DAYN[k]]),...["Glutes","Hamstrings","Quads","Back","Chest","Shoulders","Biceps","Triceps","Core"].map(g=>["g:"+g,g])];
 const srcLink=k=>k&&SRC[k]?` <a href="${SRC[k][1]}" target="_blank" rel="noopener">[${SKEYS.indexOf(k)+1}]</a>`:"";
 function drawGuide(){$("#gDay").innerHTML=GF.map(([k,n])=>`<button data-g="${k}" aria-pressed="${k===gFilter}">${n}</button>`).join("");
 const q=$("#q").value.trim().toLowerCase();const inDay=k=>new Set(dayPlan(k).items.map(i=>i.ex));
-const f=ALL().filter(e=>(gFilter==="all"||inDay(gFilter).has(e.n))&&(!q||(e.n+" "+e.g+" "+e.pm+" "+e.sm+" "+e.vars.map(v=>v[0]).join(" ")).toLowerCase().includes(q)));
+const f=ALL().filter(e=>(gFilter==="all"||(gFilter.startsWith("g:")?e.mg.includes(gFilter.slice(2)):inDay(gFilter).has(e.n)))&&(!q||(e.n+" "+e.g+" "+e.pm+" "+e.sm+" "+e.vars.map(v=>v[0]).join(" ")).toLowerCase().includes(q)));
 $("#arms").style.display=gFilter==="fri"||/arm|tone|bulk/.test(q)?"block":"none";
 $("#gl").innerHTML=f.map(e=>{const days=DAYKEYS.filter(k=>inDay(k).has(e.n)).map(k=>DAYN[k].slice(0,3));return`<div class="card g"><h3>${esc(e.n)}</h3>${days.map(d=>`<span class="tag">${d}</span>`).join("")}
 <p style="margin:6px 0"><b>Main muscles:</b> ${esc(e.pm)}${e.sm?`<br><b>Also works:</b> ${esc(e.sm)}`:""}</p>
@@ -1492,7 +1678,7 @@ if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceW
 /* ================= boot ================= */
 function render(){syncCustom();if(!cxEdit)renderCustom();{const fv=$("#fEx").value;$("#fEx").innerHTML=ALL().filter(e=>e.t!=="c").map(e=>`<option>${esc(e.n)}</option>`).join("");if(ALL().some(e=>e.n===fv))$("#fEx").value=fv}if(location.hash==="#checkin")renderCheckin();renderHome();renderFood();renderCoach();if(!(W&&W.ctx==="page"))renderWarmPage();renderPlan();renderProgress();renderReviews();drawGuide()}
 render();route();if(sess&&sess.phase==="rest")tickOn();
-claude.use("sample").then(async s=>{if(!s)return;try{const lim=await s.limits();if(lim&&lim.images){sample=s;if($("#pv").src){$("#aiB").style.display="";$("#aiNote").style.display=""}}}catch(e){}}).catch(()=>{});
+claude.use("sample").then(async s=>{if(!s)return;textAI=s;if(cxEdit)renderCustom();try{const lim=await s.limits();if(lim&&lim.images){sample=s;if($("#pv").src){$("#aiB").style.display="";$("#aiNote").style.display=""}}}catch(e){}}).catch(()=>{});
 const who=$("#who");
 const fallback=setTimeout(()=>{if(!online){loadLocal();ready=true;render();who.textContent="Saving on this device only (couldn't reach your account storage)."}},10000);
 (async()=>{try{
