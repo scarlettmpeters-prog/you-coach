@@ -1,0 +1,16 @@
+{
+  "name": "Your coach",
+  "short_name": "Your coach",
+  "description": "Your voice-led personal trainer: glute-focused workouts, warm-ups, food and progress.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#151316",
+  "theme_color": "#151316",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
